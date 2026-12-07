@@ -1,0 +1,30 @@
+[
+  {
+    "device": "ht1",
+    "loss": "with pre-emphasis (paper)",
+    "ESR_pre": 9.606185555458069,
+    "ESR_raw": 4.61781769990921,
+    "HF_ESR": 4.982255771756172
+  },
+  {
+    "device": "ht1",
+    "loss": "without pre-emphasis",
+    "ESR_pre": 19.571296870708466,
+    "ESR_raw": 2.974381111562252,
+    "HF_ESR": 9.983362257480621
+  },
+  {
+    "device": "muff",
+    "loss": "with pre-emphasis (paper)",
+    "ESR_pre": 29.29113507270813,
+    "ESR_raw": 11.917761713266373,
+    "HF_ESR": 24.10324513912201
+  },
+  {
+    "device": "muff",
+    "loss": "without pre-emphasis",
+    "ESR_pre": 31.1351478099823,
+    "ESR_raw": 11.390551179647446,
+    "HF_ESR": 25.589066743850708
+  }
+]

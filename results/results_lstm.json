@@ -1,0 +1,98 @@
+[
+  {
+    "model": "lstm32",
+    "hidden": 32,
+    "params": 4513,
+    "train_seconds": 340,
+    "epochs": 150,
+    "test_ESR_pct": 12.29134202003479,
+    "test_ESR_noPre_pct": 5.915522202849388,
+    "rt_factor": 10.85205073883323,
+    "train_minutes": 3.274546507994334,
+    "device": "ht1"
+  },
+  {
+    "model": "lstm48",
+    "hidden": 48,
+    "params": 9841,
+    "train_seconds": 340,
+    "epochs": 150,
+    "test_ESR_pct": 18.684425950050354,
+    "test_ESR_noPre_pct": 8.995818346738815,
+    "rt_factor": 7.369796665519094,
+    "train_minutes": 3.7043755412101746,
+    "device": "ht1"
+  },
+  {
+    "model": "lstm64",
+    "hidden": 64,
+    "params": 17217,
+    "train_seconds": 340,
+    "epochs": 150,
+    "test_ESR_pct": 9.607265889644623,
+    "test_ESR_noPre_pct": 4.618362709879875,
+    "rt_factor": 5.760616705263797,
+    "train_minutes": 4.08438907066981,
+    "device": "ht1"
+  },
+  {
+    "model": "lstm96",
+    "hidden": 96,
+    "params": 38113,
+    "train_seconds": 340,
+    "epochs": 150,
+    "test_ESR_pct": 8.1043541431427,
+    "test_ESR_noPre_pct": 3.6873459815979004,
+    "rt_factor": 5.0798017397675315,
+    "train_minutes": 7.144547295570374,
+    "device": "ht1"
+  },
+  {
+    "model": "lstm32_muff",
+    "hidden": 32,
+    "params": 4513,
+    "train_seconds": 340,
+    "epochs": 150,
+    "test_ESR_pct": 29.85014319419861,
+    "test_ESR_noPre_pct": 12.520553171634674,
+    "rt_factor": 12.710361325766684,
+    "train_minutes": 3.280475044250488,
+    "device": "muff"
+  },
+  {
+    "model": "lstm48_muff",
+    "hidden": 48,
+    "params": 9841,
+    "train_seconds": 340,
+    "epochs": 150,
+    "test_ESR_pct": 38.204047083854675,
+    "test_ESR_noPre_pct": 14.35444951057434,
+    "rt_factor": 8.347905234971103,
+    "train_minutes": 3.7686767896016438,
+    "device": "muff"
+  },
+  {
+    "model": "lstm64_muff",
+    "hidden": 64,
+    "params": 17217,
+    "train_seconds": 340,
+    "epochs": 150,
+    "test_ESR_pct": 29.29113507270813,
+    "test_ESR_noPre_pct": 11.917761713266373,
+    "rt_factor": 5.042186891126917,
+    "train_minutes": 4.118587783972422,
+    "device": "muff"
+  },
+  {
+    "model": "lstm96_muff",
+    "hidden": 96,
+    "params": 38113,
+    "train_seconds": 340,
+    "epochs": 150,
+    "test_ESR_pct": 27.017033100128174,
+    "test_ESR_noPre_pct": 11.06438860297203,
+    "rt_factor": 4.892131161862217,
+    "train_minutes": 7.241843326886495,
+    "device": "muff"
+  }
+]
